@@ -1,0 +1,9 @@
+# Ignore Compiled Binaries
+*.exe
+*.out
+*.o
+*.class
+
+# OS Specific
+.DS_Store
+Thumbs.db

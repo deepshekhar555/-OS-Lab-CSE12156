@@ -1,0 +1,11 @@
+OPERATING SYSTEM FUNDAMENTALS
+-----------------------------
+1. Shell: 
+   - A command-line interpreter that acts as an interface between the user and the Kernel.
+   - Accepts user commands, interprets them, and sends them to the Kernel for execution.
+   - Examples: bash, sh, zsh, csh.
+
+2. Kernel:
+   - The core (heart) of the Operating System.
+   - Directly interacts with the hardware.
+   - Manages system resources (CPU, Memory, Devices) and handles system calls.
